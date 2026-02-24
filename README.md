@@ -7,6 +7,15 @@ A beautiful, responsive weather application built with HTML, CSS, and JavaScript
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+## 🚀 Project Preview
+
+<p align="center">
+  <img src="weather app 1.png" width="410"/>
+  <img src="weather app 2.png" width="104"/>
+</p>
+
+----
+
 ## ✨ Features
 
 - **Real-time Weather Data**: Get current weather information for any city worldwide
